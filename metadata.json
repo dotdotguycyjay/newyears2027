@@ -1,0 +1,6 @@
+{
+  "name": "2026 → 2027 Cinema Broadcast",
+  "description": "A full-screen living room TV countdown broadcast celebrating 2026 cinema and transitioning into 2027 with curated facts and atmospheric movie scenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
